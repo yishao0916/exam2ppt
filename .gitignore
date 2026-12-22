@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 工具链
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 生成物
+*.pptx
+!examples/*.pptx
+*.pdf
+!examples/*.pdf
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
