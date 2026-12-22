@@ -19,7 +19,7 @@
 需要 Python 3.9+。
 
 ```bash
-git clone https://github.com/<你的用户名>/exam2ppt.git
+git clone https://github.com/yishao0916/exam2ppt.git
 cd exam2ppt
 pip install -r requirements.txt
 ```
